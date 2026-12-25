@@ -1,0 +1,8 @@
+{
+  "name": "Remix stick-25-12",
+  "description": "Imported from GitHub: alejandrohuezoruiz-cell/stick-25-12",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

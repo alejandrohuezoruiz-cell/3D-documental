@@ -1,0 +1,1265 @@
+{
+  "slug": "prohibicion-navidad-1647",
+  "title": "El año en que prohibieron la Navidad (1647)",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "hardCutLoop": true,
+  "emphasisWords": [
+    "gobierno",
+    "prohibiera",
+    "Navidad",
+    "ley",
+    "soldados",
+    "cena",
+    "1647",
+    "Inglaterra",
+    "decreto",
+    "parranda",
+    "Pregoneros",
+    "regalos",
+    "trabajar",
+    "tiendas",
+    "fuerza",
+    "chimeneas",
+    "pavo",
+    "cortinas",
+    "escondidos",
+    "fútbol",
+    "Rebelión",
+    "Pudín",
+    "bolazos",
+    "trece",
+    "años",
+    "cayó",
+    "1660",
+    "volvió",
+    "festejo",
+    "nadie"
+  ],
+  "cast": {
+    "heroFlow": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "santa-suit",
+      "color": "#c8202f",
+      "accentColor": "#d9342b",
+      "hat": "santa-hat",
+      "shoes": "sneakers",
+      "tattoos": true,
+      "chain": "diamond",
+      "badge": ""
+    },
+    "amigo1": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#2a7a4b",
+      "hat": "cap-visor",
+      "shoes": "sneakers",
+      "badge": ""
+    },
+    "soldado1": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "austrian-1788",
+      "color": "#4a4036",
+      "hat": "shako-1788",
+      "badge": ""
+    },
+    "soldado2": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "austrian-1788",
+      "color": "#4a4036",
+      "hat": "shako-1788",
+      "badge": ""
+    },
+    "tendero": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#8c6d46",
+      "hat": "none",
+      "badge": ""
+    },
+    "vecino1": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#52708f",
+      "hat": "none",
+      "badge": ""
+    },
+    "vecino2": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#945247",
+      "hat": "none",
+      "badge": ""
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "P1 Gancho · Macro sello rojo cayendo sobre decreto y corona",
+      "t0": 0.0,
+      "t1": 2.0,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¿Imaginas que el gobierno",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [0.18, 1.85, 2.35],
+        "to": [0.0, 1.62, 1.95],
+        "lookAt": [0.0, 1.48, -0.18],
+        "lens": 42
+      },
+      "props": [
+        { "name": "corona_s01", "visible": true },
+        { "name": "decreto_s01", "visible": true },
+        {
+          "name": "sello_rojo",
+          "visible": true,
+          "from": [0.0, 2.55, 0.25],
+          "moveTo": [0.0, 1.12, 0.14],
+          "rotateTo": [0.22, 0, 0]
+        }
+      ],
+      "actors": [],
+      "fx": [
+        { "type": "sparkles", "count": 56 },
+        { "type": "impact-lines", "at": 0.62, "duration": 0.45, "pos": [0.0, 1.25, 0.18], "scale": 1.35 }
+      ],
+      "sfx": [{ "at": 0.58, "type": "thud" }, { "at": 0.62, "type": "sparkle" }]
+    },
+    {
+      "id": "s02",
+      "beat": "P1 Gancho · revealPullback aéreo calle nevada + soldado1 arranca corona",
+      "t0": 2.0,
+      "t1": 4.2,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "prohibiera la Navidad por ley…",
+      "camera": {
+        "move": "revealPullback",
+        "from": [-0.6, 6.2, 5.2],
+        "to": [0.4, 5.4, 6.8],
+        "lookAt": [-0.8, 1.4, -1.6],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "corona_puerta",
+          "from": [-2.5, 1.72, -4.42],
+          "moveTo": [-1.8, 0.42, -3.15],
+          "rotateTo": [0.35, 0.4, 2.1]
+        },
+        {
+          "name": "nieve_cayendo",
+          "from": [0, 3.8, 0],
+          "moveTo": [0, 0.4, 0]
+        }
+      ],
+      "actors": [
+        {
+          "id": "soldado1",
+          "pos": [-2.3, 0, -3.7],
+          "moveTo": [-1.85, 0, -3.1],
+          "cycle": "march",
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "heroFlow",
+          "pos": [0.25, 0, 1.2],
+          "facing": -1,
+          "pose": "shrug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 44 }],
+      "sfx": [{ "at": 0.08, "type": "whoosh" }, { "at": 0.65, "type": "pop" }]
+    },
+    {
+      "id": "s03",
+      "beat": "P1 Gancho · Contrapicado bajo heroFlow + soldado1 se lleva pavo_dorado",
+      "t0": 4.2,
+      "t1": 6.8,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "y mandara soldados a quitarte tu cena?",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.5, 0.28, 3.4],
+        "to": [0.28, 0.34, 3.18],
+        "lookAt": [0.0, 0.96, 0.45],
+        "lens": 30
+      },
+      "props": [
+        {
+          "name": "pavo_dorado",
+          "from": [-1.85, 1.08, -0.55],
+          "moveTo": [1.85, 1.08, -0.55]
+        },
+        {
+          "name": "nieve_cayendo",
+          "from": [0, 3.4, 0],
+          "moveTo": [0, 0.0, 0]
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.35, 0, 1.25],
+          "facing": 1,
+          "pose": "shrug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "one-up", "mouth": "talk-o" }
+          ]
+        },
+        {
+          "id": "soldado1",
+          "pos": [-1.95, 0, -0.65],
+          "moveTo": [1.75, 0, -0.65],
+          "cycle": "march",
+          "facing": 1,
+          "pose": "carry-bag",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "angry", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 40 }],
+      "sfx": [{ "at": 0.15, "type": "pop" }, { "at": 0.8, "type": "whoosh" }]
+    },
+    {
+      "id": "s04",
+      "beat": "P2 Decreto 1647 · whipPan a Plaza del Parlamento, soldado2 clava ley_1647",
+      "t0": 6.8,
+      "t1": 9.3,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "En 1647, Inglaterra prohibió celebrar",
+      "camera": {
+        "move": "whipPan",
+        "from": [-14.0, 4.4, -8.5],
+        "to": [-25.6, 1.75, -11.4],
+        "lookAt": [-26.0, 1.65, -17.2],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "ley_1647",
+          "from": [-26.0, 3.1, -18.35],
+          "moveTo": [-26.0, 2.48, -18.35]
+        }
+      ],
+      "actors": [
+        {
+          "id": "soldado2",
+          "pos": [-26.55, 0.4, -17.65],
+          "facing": 1,
+          "pose": "point",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "vecino1",
+          "pos": [-24.95, 0, -16.4],
+          "facing": -1,
+          "pose": "stand",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o" }
+          ]
+        },
+        {
+          "id": "vecino2",
+          "pos": [-27.25, 0, -16.1],
+          "facing": 1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "impact-lines", "at": 0.35, "duration": 0.4, "pos": [-26.0, 2.45, -18.2], "scale": 1.25 },
+        { "type": "dust", "count": 36 }
+      ],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.35, "type": "thud" }]
+    },
+    {
+      "id": "s05",
+      "beat": "P2 Decreto 1647 · snapZoom sobre calendario 25 DIC PROHIBIDO",
+      "t0": 9.3,
+      "t1": 11.7,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "el veinticinco de diciembre por decreto.",
+      "camera": {
+        "move": "snapZoom",
+        "from": [0.0, 1.5, 4.15],
+        "to": [0.0, 1.46, 3.6],
+        "lookAt": [0.0, 1.32, -0.35],
+        "lens": 34
+      },
+      "props": [
+        { "name": "calendario_1647", "visible": true, "from": [-0.35, 1.62, -0.65] }
+      ],
+      "actors": [
+        {
+          "id": "soldado1",
+          "pos": [0.95, 0, 0.25],
+          "facing": -1,
+          "pose": "shout-with-fist-up",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 36 }],
+      "sfx": [{ "at": 0.06, "type": "thud" }]
+    },
+    {
+      "id": "s06",
+      "beat": "P2 Comedia · amigo1 bailando con taza y soldado2 regañándolo",
+      "t0": 11.7,
+      "t1": 13.9,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Decían que era pura parranda.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 1.24, 4.2],
+        "to": [0.0, 1.20, 3.85],
+        "lookAt": [0.0, 0.96, 0.85],
+        "lens": 32
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "amigo1",
+          "pos": [-0.82, 0, 0.95],
+          "facing": 1,
+          "pose": "drink",
+          "heldProp": "mug",
+          "jumpArc": 0.28,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "soldado2",
+          "pos": [0.85, 0, 0.85],
+          "facing": -1,
+          "pose": "point",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout", "extras": ["stress-lines"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 34 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }, { "at": 0.5, "type": "alarm" }]
+    },
+    {
+      "id": "s07",
+      "beat": "P3 Represión · followActor soldado1 marchando por calle nevada",
+      "t0": 13.9,
+      "t1": 16.4,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Pregoneros gritaron por todas las calles:",
+      "camera": {
+        "move": "pushIn",
+        "followActor": "soldado1",
+        "from": [-1.2, 1.28, 4.95],
+        "to": [2.2, 1.28, 4.75],
+        "lookAt": [0.0, 1.0, 0.5],
+        "lens": 32
+      },
+      "props": [
+        { "name": "nieve_cayendo", "from": [0, 3.6, 0], "moveTo": [0, 0.2, 0] }
+      ],
+      "actors": [
+        {
+          "id": "soldado1",
+          "pos": [-1.85, 0, 0.8],
+          "moveTo": [1.85, 0, 0.8],
+          "cycle": "march",
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "heldProp": "lantern",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 40 }],
+      "sfx": [{ "at": 0.12, "type": "alarm" }]
+    },
+    {
+      "id": "s08",
+      "beat": "P3 Represión · arcLeft rodeando a heroFlow y amigo1 molestos con regalo",
+      "t0": 16.4,
+      "t1": 18.8,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "«¡Sin regalos, todos a trabajar!».",
+      "camera": {
+        "move": "arcLeft",
+        "from": [0.45, 1.26, 4.4],
+        "to": [-0.35, 1.22, 4.15],
+        "lookAt": [0.1, 0.96, 0.75],
+        "lens": 32
+      },
+      "props": [
+        { "name": "regalo_cerrado", "from": [1.45, 0.26, 0.35] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.65, 0, 0.95],
+          "facing": 1,
+          "pose": "arms-crossed",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "angry", "mouth": "grimace" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.58, 0, 0.92],
+          "facing": -1,
+          "pose": "arms-crossed",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "worried", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.15, "type": "pop" }]
+    },
+    {
+      "id": "s09",
+      "beat": "P3 Represión · whipPan a tienda_abierta, puerta se abre de golpe",
+      "t0": 18.8,
+      "t1": 21.1,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Abrieron tiendas a la fuerza.",
+      "camera": {
+        "move": "whipPan",
+        "from": [1.4, 1.55, 1.6],
+        "to": [2.85, 1.48, 0.95],
+        "lookAt": [2.9, 1.42, -4.45],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "puerta_tienda",
+          "from": [2.15, 1.12, -4.52],
+          "rotateTo": [0, -1.85, 0]
+        }
+      ],
+      "actors": [
+        {
+          "id": "soldado2",
+          "pos": [1.45, 0, -2.55],
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "tendero",
+          "pos": [3.15, 0, -3.95],
+          "moveTo": [3.55, 0, -2.45],
+          "cycle": "walk",
+          "facing": -1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "impact-lines", "at": 0.25, "duration": 0.35, "pos": [2.9, 1.5, -4.2], "scale": 1.2 },
+        { "type": "dust", "count": 32 }
+      ],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.24, "type": "thud" }]
+    },
+    {
+      "id": "s10",
+      "beat": "P3 Vigilancia · Toma aérea media patrulla entre casas Tudor nevadas",
+      "t0": 21.1,
+      "t1": 23.6,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Soldados armados vigilaron cada casa",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.5, 4.5, 5.4],
+        "to": [0.4, 4.2, 4.8],
+        "lookAt": [0.0, 1.0, -1.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "nieve_cayendo", "from": [0, 3.8, 0], "moveTo": [0, 0.2, 0] }
+      ],
+      "actors": [
+        {
+          "id": "soldado1",
+          "pos": [-2.2, 0, -0.4],
+          "moveTo": [0.8, 0, -0.4],
+          "cycle": "march",
+          "facing": 1,
+          "pose": "march",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line" }
+          ]
+        },
+        {
+          "id": "soldado2",
+          "pos": [-3.6, 0, -1.2],
+          "moveTo": [-0.6, 0, -1.2],
+          "cycle": "march",
+          "facing": 1,
+          "pose": "march",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "angry", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 40 }],
+      "sfx": []
+    },
+    {
+      "id": "s11",
+      "beat": "P3 Vigilancia · Contraste cómico soldado1 husmeando chimenea_humo",
+      "t0": 23.6,
+      "t1": 25.9,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "olfateando humo en las chimeneas.",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.85, 1.45, 4.1],
+        "to": [-0.85, 2.2, 3.6],
+        "lookAt": [-0.85, 3.85, -3.9],
+        "lens": 30
+      },
+      "props": [
+        {
+          "name": "chimenea_humo",
+          "from": [-0.85, 5.2, -5.85],
+          "bounce": { "amp": 0.08, "freq": 1.2 }
+        },
+        {
+          "name": "aroma_humo",
+          "visible": true,
+          "from": [-0.85, 6.7, -5.85],
+          "moveTo": [-0.85, 8.8, -5.85]
+        }
+      ],
+      "actors": [
+        {
+          "id": "soldado1",
+          "pos": [-0.85, 0, -0.4],
+          "facing": 1,
+          "pose": "drink",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "o" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "smoke", "count": 85, "pos": [-0.85, 6.85, -5.85] }
+      ],
+      "sfx": [{ "at": 0.25, "type": "pop" }]
+    },
+    {
+      "id": "s12",
+      "beat": "P4 Zona Sala · whipPan interior, soldado1 irrumpe y se lleva pavo_dorado",
+      "t0": 25.9,
+      "t1": 28.6,
+      "set": "puritanLondonWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Si olían pavo, ¡te quitaban la cena!",
+      "camera": {
+        "move": "whipPan",
+        "from": [24.8, 1.75, -11.4],
+        "to": [24.0, 1.62, -12.1],
+        "lookAt": [24.8, 1.15, -17.6],
+        "lens": 30
+      },
+      "props": [
+        {
+          "name": "puerta_sala",
+          "from": [20.6, 1.12, -19.2],
+          "rotateTo": [0, 1.45, 0]
+        },
+        {
+          "name": "pavo_dorado",
+          "from": [25.65, 1.25, -17.25],
+          "moveTo": [22.0, 1.25, -17.55]
+        }
+      ],
+      "actors": [
+        {
+          "id": "soldado1",
+          "pos": [25.65, 0, -17.3],
+          "moveTo": [22.0, 0, -17.6],
+          "cycle": "panic-run",
+          "facing": -1,
+          "pose": "carry-bag",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "angry", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "heroFlow",
+          "pos": [26.85, 0, -17.2],
+          "moveTo": [23.8, 0, -17.35],
+          "cycle": "panic-run",
+          "facing": -1,
+          "pose": "panic-run",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [27.95, 0, -17.45],
+          "moveTo": [24.9, 0, -17.6],
+          "cycle": "panic-run",
+          "facing": -1,
+          "pose": "panic-run",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "impact-lines", "at": 0.18, "duration": 0.4, "pos": [24.8, 1.45, -17.5], "scale": 1.3 },
+        { "type": "dust", "count": 32 }
+      ],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.2, "type": "thud" }]
+    },
+    {
+      "id": "s13",
+      "beat": "P4 Zona Sala · flashCut plano bajo heroico heroFlow desafiante",
+      "t0": 28.6,
+      "t1": 30.8,
+      "set": "puritanLondonWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "flashCut",
+      "narration": "Pero la gente no se dejó.",
+      "camera": {
+        "move": "snapZoom",
+        "from": [26.0, 0.36, -13.3],
+        "to": [26.0, 0.42, -13.75],
+        "lookAt": [26.0, 1.0, -17.0],
+        "lens": 32
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [26.0, 0, -17.0],
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "impact-lines", "at": 0.0, "duration": 0.38, "pos": [26.0, 1.3, -17.0], "scale": 1.25 }
+      ],
+      "sfx": [{ "at": 0.02, "type": "thud" }]
+    },
+    {
+      "id": "s14",
+      "beat": "P4 Zona Sala · arcRight cierran cortinas y sacan pudin_navidad escondido",
+      "t0": 30.8,
+      "t1": 33.4,
+      "set": "puritanLondonWorld",
+      "lighting": "day-interior-window",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Cerraban cortinas y cenaban escondidos…",
+      "camera": {
+        "move": "arcRight",
+        "from": [25.6, 1.38, -13.1],
+        "to": [26.35, 1.34, -13.3],
+        "lookAt": [26.0, 1.85, -18.5],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "cortinas_sala_L",
+          "from": [23.85, 2.54, -21.95],
+          "moveTo": [25.24, 2.54, -21.95]
+        },
+        {
+          "name": "cortinas_sala_R",
+          "from": [28.15, 2.54, -21.95],
+          "moveTo": [26.76, 2.54, -21.95]
+        },
+        {
+          "name": "pudin_navidad",
+          "from": [26.0, 0.25, -17.35],
+          "moveTo": [26.0, 0.94, -18.0]
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [25.05, 0, -17.25],
+          "facing": 1,
+          "pose": "sneak",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [27.0, 0, -17.25],
+          "facing": -1,
+          "pose": "sneak",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 46 }],
+      "sfx": [{ "at": 0.15, "type": "whoosh" }, { "at": 0.75, "type": "sparkle" }]
+    },
+    {
+      "id": "s15",
+      "beat": "P5 Rebelión · whipPan calle nevada, fútbol con balon_futbol",
+      "t0": 33.4,
+      "t1": 35.8,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "¡y jugaron fútbol en la calle!",
+      "camera": {
+        "move": "whipPan",
+        "from": [4.2, 1.35, 3.8],
+        "to": [0.0, 1.24, 4.35],
+        "lookAt": [0.0, 0.98, 0.95],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "balon_futbol",
+          "visible": true,
+          "from": [-0.8, 0.32, 1.15],
+          "moveTo": [0.95, 0.45, 1.05],
+          "bounce": { "amp": 1.65, "freq": 1.65 },
+          "rotateTo": [0.0, 0.0, -9.4]
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.95, 0, 1.15],
+          "facing": 1,
+          "jumpArc": 0.45,
+          "pose": "shout-with-fist-up",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.95, 0, 1.1],
+          "facing": -1,
+          "jumpArc": 0.38,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "open-shout" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 56 }],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.3, "type": "pop" }]
+    },
+    {
+      "id": "s16",
+      "beat": "P5 Rebelión · pushIn rápido heroFlow reuniendo al pueblo",
+      "t0": 35.8,
+      "t1": 38.2,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¿Y cómo respondió todo el pueblo?",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 1.28, 4.9],
+        "to": [0.0, 1.22, 4.35],
+        "lookAt": [0.0, 0.98, 0.7],
+        "lens": 30
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.1],
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "talk-a" }
+          ]
+        },
+        {
+          "id": "vecino1",
+          "pos": [-2.15, 0, 0.25],
+          "moveTo": [-1.15, 0, 0.55],
+          "cycle": "walk",
+          "facing": 1,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "vecino2",
+          "pos": [2.15, 0, 0.25],
+          "moveTo": [1.15, 0, 0.55],
+          "cycle": "walk",
+          "facing": -1,
+          "pose": "shout-with-fist-up",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 40 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s17",
+      "beat": "P5 Rebelión · handheld tenso bajo: Rebelión del Pudín",
+      "t0": 38.2,
+      "t1": 40.9,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¡Se armó la famosa Rebelión del Pudín!",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.032,
+        "from": [0.0, 0.35, 4.35],
+        "to": [0.0, 0.42, 3.95],
+        "lookAt": [0.0, 0.98, 0.65],
+        "lens": 30
+      },
+      "props": [
+        { "name": "pudin_rebel_1", "visible": true, "from": [-0.55, 1.38, 1.05], "moveTo": [-0.55, 1.56, 1.05] },
+        { "name": "pudin_rebel_2", "visible": true, "from": [0.65, 1.36, 0.98], "moveTo": [0.65, 1.54, 0.98] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.15, 0, 0.95],
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.95, 0, 0.85],
+          "facing": -1,
+          "pose": "shout-with-fist-up",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "vecino1",
+          "pos": [-1.15, 0, 0.72],
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "impact-lines", "at": 0.12, "duration": 0.45, "pos": [0.0, 1.45, 0.85], "scale": 1.45 },
+        { "type": "dust", "count": 48 }
+      ],
+      "sfx": [{ "at": 0.08, "type": "thud" }, { "at": 0.25, "type": "pop" }]
+    },
+    {
+      "id": "s18",
+      "beat": "P5 Rebelión · Bolazos de nieve volando, soldados huyen en pánico",
+      "t0": 40.9,
+      "t1": 43.4,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¡A bolazos sacaron a los soldados!",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.4, 1.32, 5.4],
+        "to": [0.65, 1.28, 5.15],
+        "lookAt": [0.5, 1.0, 0.55],
+        "lens": 28
+      },
+      "props": [
+        { "name": "bola_nieve_1", "visible": true, "at": 0.0, "duration": 0.45, "from": [-1.25, 1.28, 0.95], "moveTo": [1.85, 1.22, 0.48] },
+        { "name": "bola_nieve_2", "visible": true, "at": 0.14, "duration": 0.48, "from": [-0.55, 1.38, 1.05], "moveTo": [2.25, 1.48, 0.05] },
+        { "name": "bola_nieve_3", "visible": true, "at": 0.28, "duration": 0.46, "from": [-1.35, 1.18, 0.88], "moveTo": [2.05, 1.08, 0.42] },
+        { "name": "bola_nieve_4", "visible": true, "at": 0.42, "duration": 0.45, "from": [-0.62, 1.25, 1.08], "moveTo": [2.55, 1.32, -0.02] },
+        { "name": "bola_nieve_5", "visible": true, "at": 0.58, "duration": 0.42, "from": [-1.28, 1.42, 0.92], "moveTo": [2.35, 1.28, 0.44] },
+        { "name": "bola_nieve_6", "visible": true, "at": 0.72, "duration": 0.28, "from": [-0.58, 1.15, 1.12], "moveTo": [2.85, 1.18, -0.04] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-1.55, 0, 1.05],
+          "facing": 1,
+          "pose": "point",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "angry", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [-0.75, 0, 1.15],
+          "facing": 1,
+          "pose": "shout-with-fist-up",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "soldado1",
+          "pos": [0.35, 0, 0.55],
+          "moveTo": [2.25, 0, 0.45],
+          "cycle": "panic-run",
+          "facing": 1,
+          "pose": "panic-run",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        },
+        {
+          "id": "soldado2",
+          "pos": [1.05, 0, 0.05],
+          "moveTo": [2.95, 0, -0.05],
+          "cycle": "panic-run",
+          "facing": 1,
+          "pose": "panic-run",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "debris", "count": 90, "pos": [0.9, 1.35, 0.45] }
+      ],
+      "sfx": [{ "at": 0.12, "type": "pop" }, { "at": 0.35, "type": "thud" }, { "at": 0.65, "type": "pop" }]
+    },
+    {
+      "id": "s19",
+      "beat": "P6 Paso del tiempo · Aéreo lento sobre plaza mientras nieva 13 años",
+      "t0": 43.4,
+      "t1": 45.9,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Eso duró trece largos años",
+      "camera": {
+        "move": "craneUp",
+        "from": [-26.0, 3.8, -10.8],
+        "to": [-26.0, 4.4, -10.2],
+        "lookAt": [-26.0, 1.15, -17.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "calendario_1647", "visible": true, "from": [-27.6, 1.45, -17.0] },
+        { "name": "nieve_cayendo", "from": [-26.0, 4.8, -16.0], "moveTo": [-26.0, 0.2, -16.0] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-25.8, 0, -16.2],
+          "facing": 1,
+          "pose": "arms-crossed",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "flat", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 48 }],
+      "sfx": []
+    },
+    {
+      "id": "s20",
+      "beat": "P6 Caída · whipPan decreto ley_1647 estalla en pedazos",
+      "t0": 45.9,
+      "t1": 48.2,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "hasta que cayó ese gobierno.",
+      "camera": {
+        "move": "whipPan",
+        "exact": true,
+        "from": [-25.2, 2.55, -13.6],
+        "to": [-26.0, 2.15, -14.1],
+        "lookAt": [-26.0, 2.05, -18.35],
+        "lens": 36
+      },
+      "props": [
+        {
+          "name": "ley_1647",
+          "from": [-26.0, 2.48, -18.35],
+          "moveTo": [-26.0, 1.05, -17.6],
+          "rotateTo": [0.4, 0.25, -0.55],
+          "exploded": true,
+          "explodeAmount": 0.92
+        }
+      ],
+      "actors": [],
+      "fx": [
+        { "type": "impact-lines", "at": 0.12, "duration": 0.45, "pos": [-26.0, 2.2, -18.0], "scale": 1.5 },
+        { "type": "sparkles", "count": 64 }
+      ],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.18, "type": "cannon" }]
+    },
+    {
+      "id": "s21",
+      "beat": "P7 Regreso 1660 · flashCut dorado exterior-sunset + campana_1660 sonando",
+      "t0": 48.2,
+      "t1": 51.0,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunset",
+      "softGodRay": true,
+      "transitionIn": "flashCut",
+      "narration": "En 1660 volvió por fin la Navidad.",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [-26.2, 8.6, -15.4],
+        "to": [-26.0, 8.85, -16.1],
+        "lookAt": [-26.0, 9.05, -21.95],
+        "lens": 34
+      },
+      "props": [
+        {
+          "name": "campana_1660",
+          "from": [-26.0, 9.85, -21.95],
+          "rotateFrom": [0, 0, -0.38],
+          "rotateTo": [0, 0, 0.42]
+        },
+        { "name": "cartel_abierto_1647", "visible": false },
+        { "name": "cartel_navidad_1660", "visible": true },
+        { "name": "luces_1660", "visible": true }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 88 }],
+      "sfx": [{ "at": 0.08, "type": "sparkle" }, { "at": 0.85, "type": "sparkle" }]
+    },
+    {
+      "id": "s22",
+      "beat": "P8 Remate · Contrapicado épico bajo heroFlow con tenis blancos y cadena",
+      "t0": 51.0,
+      "t1": 53.6,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunset",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Intentaron borrarla con soldados y leyes…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 0.30, 3.65],
+        "to": [0.0, 0.36, 3.4],
+        "lookAt": [0.0, 0.96, 1.15],
+        "lens": 30
+      },
+      "props": [
+        { "name": "nieve_cayendo", "from": [0, 3.6, 0], "moveTo": [0, 0.4, 0] },
+        { "name": "cartel_abierto_1647", "visible": false },
+        { "name": "cartel_navidad_1660", "visible": true },
+        { "name": "luces_1660", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.15],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 46 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s23",
+      "beat": "P8 Remate · amigo1 choca los cinco alegre con heroFlow",
+      "t0": 53.6,
+      "t1": 56.1,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunset",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "pero jamás apagaron el festejo.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 1.24, 4.35],
+        "to": [0.0, 1.20, 4.05],
+        "lookAt": [0.0, 0.96, 1.1],
+        "lens": 32
+      },
+      "props": [
+        { "name": "cartel_abierto_1647", "visible": false },
+        { "name": "cartel_navidad_1660", "visible": true },
+        { "name": "luces_1660", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.58, 0, 1.15],
+          "facing": 1,
+          "pose": "wave",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.62, 0, 1.15],
+          "facing": -1,
+          "pose": "wave",
+          "jumpArc": 0.22,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 64 }],
+      "sfx": [{ "at": 0.12, "type": "sparkle" }]
+    },
+    {
+      "id": "s24",
+      "beat": "P8 Remate · revealPullback aéreo con mesa_plaza y pavo_dorado para corte en seco",
+      "t0": 56.1,
+      "t1": 59.0,
+      "set": "puritanLondonWorld",
+      "lighting": "exterior-sunset",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Hoy nadie se mete con tu cena.",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.0, 1.35, 4.35],
+        "to": [0.0, 2.55, 5.15],
+        "lookAt": [0.0, 1.0, 0.5],
+        "lookAtTo": [0.0, 1.25, -0.4],
+        "lens": 32
+      },
+      "props": [
+        { "name": "mesa_plaza", "visible": true },
+        { "name": "pavo_dorado", "from": [0.0, 0.93, 0.45] },
+        { "name": "cartel_abierto_1647", "visible": false },
+        { "name": "cartel_navidad_1660", "visible": true },
+        { "name": "luces_1660", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-1.25, 0, 0.75],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [1.25, 0, 0.75],
+          "facing": -1,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 72 }],
+      "sfx": [{ "at": 0.08, "type": "sparkle" }]
+    }
+  ]
+}

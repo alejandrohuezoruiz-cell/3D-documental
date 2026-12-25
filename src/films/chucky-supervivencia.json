@@ -1,0 +1,1010 @@
+{
+  "slug": "chucky-supervivencia",
+  "title": "¿Sobrevivirías una noche con Chucky?",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "hardCutLoop": true,
+  "emphasisWords": [
+    "luz",
+    "pasos",
+    "chiquitos",
+    "pasillo",
+    "reglas",
+    "seis",
+    "fallas",
+    "salva",
+    "uno",
+    "linterna",
+    "puerta",
+    "Chucky",
+    "metro",
+    "oscuro",
+    "tobillos",
+    "suelo",
+    "espalda",
+    "pared",
+    "dos",
+    "cama",
+    "armario",
+    "tamaño",
+    "suyos",
+    "esperando",
+    "tres",
+    "contra",
+    "cobija",
+    "cuchillo",
+    "baúl",
+    "candado",
+    "cuidado",
+    "cincuenta",
+    "ocho",
+    "llorará",
+    "niño",
+    "ayuda",
+    "abras",
+    "amanezca",
+    "aguantas",
+    "trampa",
+    "Comenta",
+    "ruleta"
+  ],
+  "cast": {
+    "heroFlow": {
+      "type": "hero-human-3d",
+      "scale": 1.0
+    },
+    "chucky": {
+      "type": "chucky-3d",
+      "scale": 0.48
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "Apagón · Pasillo",
+      "t0": 0.0,
+      "t1": 1.8,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Se fue la luz...",
+      "camera": {
+        "move": "pushIn",
+        "from": [-14.2, 1.48, 3.25],
+        "to": [-14.0, 1.42, 2.75],
+        "lookAt": [-12.9, 1.12, 0.2],
+        "lens": 36
+      },
+      "lightEvents": [
+        { "type": "power-flicker", "at": 0.2, "duration": 0.9 }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-13.2, 0, 0.6],
+          "facing": 1,
+          "yaw": 0.72,
+          "pose": "peek-from-behind",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.2, "type": "alarm" }]
+    },
+    {
+      "id": "s02",
+      "beat": "Pasos chiquitos",
+      "t0": 1.8,
+      "t1": 3.8,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "y escuchas pasos chiquitos",
+      "flashlightTarget": [-14.0, 0.8, -3.8],
+      "camera": {
+        "move": "pushIn",
+        "from": [-14.8, 1.42, 3.1],
+        "to": [-14.55, 1.32, 2.6],
+        "lookAt": [-13.85, 0.95, -1.6],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-13.6, 0, 1.2],
+          "facing": -1,
+          "yaw": 2.8,
+          "pose": "sneak",
+          "heldProp": "flashlight",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "line", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.4, "type": "thud" }]
+    },
+    {
+      "id": "s03",
+      "beat": "Sombra en pasillo",
+      "t0": 3.8,
+      "t1": 5.4,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "whipPan",
+      "narration": "en el pasillo.",
+      "flashlightTarget": [-13.8, 0.45, -2.5],
+      "camera": {
+        "move": "whipPan",
+        "from": [-14.0, 0.88, 1.45],
+        "to": [-13.9, 0.82, 1.05],
+        "lookAt": [-13.9, 0.55, -2.5],
+        "lens": 36
+      },
+      "props": [
+        {
+          "name": "chucky_shadow_silhouette",
+          "visible": true,
+          "from": [-15.2, 0.026, -2.35],
+          "moveTo": [-12.4, 0.026, -2.35]
+        }
+      ],
+      "actors": [
+        {
+          "id": "chucky",
+          "pos": [-15.2, 0, -2.5],
+          "moveTo": [-12.4, 0, -2.5],
+          "cycle": "scurry",
+          "pose": "sneak",
+          "facing": 1,
+          "yaw": 1.4
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s04",
+      "beat": "Tres reglas · 03:00",
+      "t0": 5.4,
+      "t1": 8.1,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Tienes tres reglas para llegar vivo a las seis.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 1.48, 3.5],
+        "to": [0.22, 1.40, 3.15],
+        "lookAt": [-0.22, 1.05, -0.8],
+        "lens": 34
+      },
+      "props": [
+        { "name": "clock_0300", "visible": true },
+        { "name": "clock_0558", "visible": false },
+        { "name": "clock_0600", "visible": false },
+        { "name": "window_night_pane", "visible": true },
+        { "name": "window_dawn_pane", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.25, 0, 1.2],
+          "facing": 1,
+          "yaw": 0.12,
+          "speaking": true,
+          "pose": "hand-on-hip",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": []
+    },
+    {
+      "id": "s05",
+      "beat": "Armario entreabierto",
+      "t0": 8.1,
+      "t1": 9.7,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Si fallas la última,",
+      "flashlightTarget": [2.75, 0.62, -2.35],
+      "camera": {
+        "move": "pushIn",
+        "from": [1.55, 1.05, 0.65],
+        "to": [2.05, 0.85, -0.35],
+        "lookAt": [2.75, 0.62, -2.35],
+        "lens": 42
+      },
+      "props": [
+        { "name": "closet_door_L", "rotateTo": [0, -0.58, 0] },
+        { "name": "closet_door_R", "rotateTo": [0, 0.62, 0] }
+      ],
+      "actors": [
+        {
+          "id": "chucky",
+          "pos": [2.75, 0, -2.28],
+          "pose": "sneak",
+          "facing": -1,
+          "yaw": -0.25
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": [{ "at": 0.15, "type": "whoosh" }]
+    },
+    {
+      "id": "s06",
+      "beat": "Nada te salva",
+      "t0": 9.7,
+      "t1": 11.5,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "redFlash",
+      "narration": "nada te salva.",
+      "camera": {
+        "move": "snapZoom",
+        "exact": true,
+        "from": [2.72, 0.72, -0.65],
+        "to": [2.74, 0.68, -1.18],
+        "lookAt": [2.75, 0.64, -2.25],
+        "lens": 50
+      },
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 1.6, "pos": [2.25, 1.25, -1.6] }
+      ],
+      "actors": [
+        {
+          "id": "chucky",
+          "pos": [2.75, 0, -2.25],
+          "pose": "knife-raise",
+          "yaw": 0
+        }
+      ],
+      "fx": [],
+      "sfx": [{ "at": 0.0, "type": "alarm" }]
+    },
+    {
+      "id": "s07",
+      "beat": "Regla uno · Puerta",
+      "t0": 11.5,
+      "t1": 12.8,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "whipPan",
+      "narration": "Regla uno:",
+      "flashlightTarget": [-14.0, 0.9, -4.2],
+      "camera": {
+        "move": "pushIn",
+        "from": [-14.9, 1.48, 3.25],
+        "to": [-14.65, 1.40, 2.75],
+        "lookAt": [-13.9, 0.95, -2.2],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-13.6, 0, 1.2],
+          "facing": -1,
+          "yaw": 2.95,
+          "speaking": true,
+          "pose": "point",
+          "heldProp": "flashlight",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "s08",
+      "beat": "No apagues linterna",
+      "t0": 12.8,
+      "t1": 15.8,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "nunca apagues tu linterna ni corras a la puerta.",
+      "flashlightTarget": [-14.0, 0.6, -2.6],
+      "camera": {
+        "move": "pushIn",
+        "from": [-14.75, 1.32, 3.2],
+        "to": [-14.55, 1.22, 2.7],
+        "lookAt": [-13.95, 0.78, -2.6],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-13.6, 0, 1.2],
+          "facing": -1,
+          "yaw": 3.02,
+          "pose": "sneak",
+          "heldProp": "flashlight",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        },
+        {
+          "id": "chucky",
+          "pos": [-14.0, 0, -3.55],
+          "pose": "stare",
+          "facing": 1,
+          "yaw": 0.08
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 30 }],
+      "sfx": [{ "at": 0.6, "type": "thud" }]
+    },
+    {
+      "id": "s09",
+      "beat": "Menos de un metro",
+      "t0": 15.8,
+      "t1": 18.2,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "whipPan",
+      "narration": "Chucky mide menos de un metro.",
+      "flashlightTarget": [0.55, 0.45, 1.0],
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 0.72, 3.55],
+        "to": [0.0, 0.68, 3.2],
+        "lookAt": [-0.05, 0.78, 1.0],
+        "lens": 34
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.65, 0, 1.0],
+          "facing": 1,
+          "yaw": 0.82,
+          "pose": "hand-on-hip",
+          "heldProp": "flashlight",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "one-up", "mouth": "line" }
+          ]
+        },
+        {
+          "id": "chucky",
+          "pos": [0.55, 0, 1.0],
+          "pose": "stare",
+          "yaw": -0.78
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s10",
+      "beat": "Ataca tus tobillos",
+      "t0": 18.2,
+      "t1": 20.5,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "En lo oscuro ataca tus tobillos.",
+      "flashlightTarget": [-0.05, 0.25, 1.0],
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [0.15, 0.34, 2.35],
+        "to": [0.05, 0.32, 2.05],
+        "lookAt": [-0.1, 0.32, 1.0],
+        "lens": 40
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false }
+      ],
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.4, "duration": 0.9, "pos": [0.1, 0.65, 1.5] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.5, 0, 1.0],
+          "facing": 1,
+          "yaw": 0.85,
+          "pose": "peek-from-behind",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "chucky",
+          "pos": [0.35, 0, 1.0],
+          "moveTo": [-0.18, 0, 1.02],
+          "pose": "lunge",
+          "yaw": -1.1
+        }
+      ],
+      "fx": [],
+      "sfx": [{ "at": 0.42, "type": "thud" }]
+    },
+    {
+      "id": "s11",
+      "beat": "Barre el suelo",
+      "t0": 20.5,
+      "t1": 22.8,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Barre el suelo con la luz",
+      "flashlightTarget": [0.5, 0.1, 0.4],
+      "camera": {
+        "move": "arcRight",
+        "from": [-0.35, 1.25, 3.45],
+        "to": [0.25, 1.15, 3.05],
+        "lookAt": [0.05, 0.55, 0.65],
+        "lens": 36
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.6, 0, 1.35],
+          "facing": 1,
+          "yaw": 1.45,
+          "pose": "sneak",
+          "heldProp": "flashlight",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line" }
+          ]
+        },
+        {
+          "id": "chucky",
+          "pos": [0.5, 0, 0.4],
+          "moveTo": [0.85, 0, 0.05],
+          "pose": "sneak",
+          "yaw": -0.65
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.2, "type": "whoosh" }]
+    },
+    {
+      "id": "s12",
+      "beat": "Espalda a la pared",
+      "t0": 22.8,
+      "t1": 25.0,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "y pega tu espalda a la pared.",
+      "flashlightTarget": [-0.2, 0.65, 0.6],
+      "camera": {
+        "move": "arcLeft",
+        "from": [0.95, 1.42, 0.95],
+        "to": [0.35, 1.36, 0.55],
+        "lookAt": [0.55, 1.05, -3.2],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.55, 0, -3.28],
+          "facing": 1,
+          "yaw": 0.18,
+          "pose": "stand",
+          "heldProp": "flashlight",
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] },
+            { "at": 1.1, "face": "wide", "brows": "worried", "mouth": "line", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": []
+    },
+    {
+      "id": "s13",
+      "beat": "Regla dos · Duda",
+      "t0": 25.0,
+      "t1": 27.1,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Regla dos: jamás te escondas",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 1.48, 3.55],
+        "to": [0.18, 1.40, 3.15],
+        "lookAt": [-0.05, 1.02, -1.2],
+        "lens": 34
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.05, 0, 0.85],
+          "facing": -1,
+          "yaw": -0.25,
+          "speaking": true,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s14",
+      "beat": "Cama y armario",
+      "t0": 27.1,
+      "t1": 29.5,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "debajo de la cama ni en el armario.",
+      "flashlightTarget": [-2.45, 0.22, -1.7],
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [-0.95, 0.28, -0.35],
+        "to": [-1.18, 0.26, -0.58],
+        "lookAt": [-2.45, 0.22, -1.7],
+        "lens": 38
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false },
+        { "name": "closet_door_L", "rotateTo": [0, -0.52, 0] },
+        { "name": "closet_door_R", "rotateTo": [0, 0.56, 0] }
+      ],
+      "actors": [
+        {
+          "id": "chucky",
+          "pos": [-2.45, 0, -1.65],
+          "pose": "crouch-crawl",
+          "yaw": 0.48
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": [{ "at": 0.2, "type": "whoosh" }]
+    },
+    {
+      "id": "s15",
+      "beat": "Rincón de Chucky",
+      "t0": 29.5,
+      "t1": 32.2,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Por su tamaño, esos rincones son suyos.",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [1.55, 0.65, -0.6],
+        "to": [1.75, 0.62, -0.92],
+        "lookAt": [2.65, 0.42, -2.35],
+        "lens": 40
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false },
+        { "name": "closet_door_L", "rotateTo": [0, -0.95, 0] },
+        { "name": "closet_door_R", "rotateTo": [0, 0.95, 0] }
+      ],
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 2.6, "pos": [2.4, 0.85, -1.8], "intensity": 3.8 }
+      ],
+      "actors": [
+        {
+          "id": "chucky",
+          "pos": [2.68, 0, -2.28],
+          "pose": "sneak",
+          "yaw": -0.38
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 24 }],
+      "sfx": [{ "at": 0.5, "type": "alarm" }]
+    },
+    {
+      "id": "s16",
+      "beat": "Susto bajo cama",
+      "t0": 32.2,
+      "t1": 35.0,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "flashCut",
+      "narration": "Si te metes ahí... él ya te está esperando.",
+      "camera": {
+        "move": "handheld",
+        "exact": true,
+        "handheldAmp": 0.055,
+        "from": [0.0, 0.68, 2.35],
+        "to": [0.0, 0.58, 1.65],
+        "lookAt": [0.0, 0.55, 0.1],
+        "lens": 36
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false }
+      ],
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 2.2, "pos": [0.0, 1.05, 0.65] }
+      ],
+      "actors": [
+        {
+          "id": "chucky",
+          "pos": [0.05, 0, -0.65],
+          "moveTo": [0.0, 0, 0.55],
+          "pose": "lunge-camera",
+          "yaw": 0
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 24 }],
+      "sfx": [{ "at": 0.08, "type": "alarm" }, { "at": 0.25, "type": "thud" }]
+    },
+    {
+      "id": "s17",
+      "beat": "Regla tres · Cobija",
+      "t0": 35.0,
+      "t1": 37.4,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Regla tres: usa su tamaño en su contra.",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.25, 1.48, 3.05],
+        "to": [-0.55, 1.38, 2.55],
+        "lookAt": [-1.45, 0.95, -0.85],
+        "lens": 36
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-1.15, 0, -0.45],
+          "facing": -1,
+          "yaw": -0.75,
+          "speaking": true,
+          "pose": "shout-with-fist-up",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s18",
+      "beat": "Cobija vuela",
+      "t0": 37.4,
+      "t1": 40.2,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "whipPan",
+      "narration": "Tírale una cobija encima para frenarle el cuchillo",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.1, 1.62, 3.55],
+        "to": [0.1, 1.42, 3.05],
+        "lookAt": [0.05, 0.68, 0.35],
+        "lens": 34
+      },
+      "props": [
+        { "name": "heavy_trunk", "visible": false },
+        {
+          "name": "throw_blanket",
+          "visible": true,
+          "from": [-2.6, 1.15, -1.2],
+          "moveTo": [0.45, 0.36, 0.65],
+          "scaleFrom": [1, 1, 1],
+          "scaleTo": [0.68, 1.85, 0.65],
+          "rotateFrom": [0.3, 0.0, -0.35],
+          "rotateTo": [0.0, 0.0, 0.0],
+          "at": 0.05,
+          "duration": 0.72
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.85, 0, 0.35],
+          "facing": 1,
+          "yaw": 1.15,
+          "pose": "point",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "open-shout" }
+          ]
+        },
+        {
+          "id": "chucky",
+          "pos": [0.45, 0, 0.65],
+          "pose": "trapped",
+          "yaw": 0
+        }
+      ],
+      "fx": [],
+      "sfx": [{ "at": 0.75, "type": "thud" }]
+    },
+    {
+      "id": "s19",
+      "beat": "Baúl y candado",
+      "t0": 40.2,
+      "t1": 42.8,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "y enciérralo en un baúl con candado.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 1.38, 3.35],
+        "to": [0.55, 1.18, 2.85],
+        "lookAt": [1.05, 0.62, 0.55],
+        "lens": 36
+      },
+      "props": [
+        { "name": "throw_blanket", "visible": false },
+        { "name": "heavy_trunk", "visible": true },
+        {
+          "name": "trunk_lid",
+          "rotateFrom": [-1.45, 0, 0],
+          "rotateTo": [0, 0, 0],
+          "at": 0.25,
+          "duration": 0.45
+        },
+        {
+          "name": "trunk_padlock",
+          "visible": true,
+          "scaleFrom": [0.2, 0.2, 0.2],
+          "scaleTo": [1, 1, 1],
+          "at": 0.85,
+          "duration": 0.35
+        }
+      ],
+      "lightEvents": [
+        { "type": "moon-bounce", "at": 0.0, "duration": 2.6, "pos": [1.85, 1.35, -0.45], "intensity": 4.2 }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.65, 0, 0.72],
+          "facing": 1,
+          "yaw": 1.38,
+          "pose": "push-trunk",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "grimace" }
+          ]
+        }
+      ],
+      "fx": [],
+      "sfx": [{ "at": 0.68, "type": "thud" }, { "at": 1.05, "type": "pop" }]
+    },
+    {
+      "id": "s20",
+      "beat": "Reloj 05:58",
+      "t0": 42.8,
+      "t1": 45.5,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "Pero cuidado... a las cinco cincuenta y ocho",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [-1.05, 0.84, -1.95],
+        "to": [-0.98, 0.80, -2.28],
+        "lookAt": [-0.95, 0.77, -3.02],
+        "lens": 50
+      },
+      "props": [
+        { "name": "clock_0300", "visible": false },
+        { "name": "clock_0558", "visible": true },
+        { "name": "clock_0600", "visible": false }
+      ],
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.2, "duration": 2.2, "pos": [-0.95, 0.85, -2.5] }
+      ],
+      "actors": [],
+      "fx": [{ "type": "dust", "count": 22 }],
+      "sfx": [{ "at": 0.25, "type": "alarm" }]
+    },
+    {
+      "id": "s21",
+      "beat": "Llanto engañoso",
+      "t0": 45.5,
+      "t1": 48.0,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-blackout-moon",
+      "transitionIn": "cut",
+      "narration": "llorará como un niño pidiendo ayuda.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.45, 1.28, 3.25],
+        "to": [0.62, 1.12, 2.75],
+        "lookAt": [1.08, 0.65, 0.58],
+        "lens": 36
+      },
+      "props": [
+        { "name": "clock_0300", "visible": false },
+        { "name": "clock_0558", "visible": true },
+        { "name": "clock_0600", "visible": false },
+        { "name": "heavy_trunk", "visible": true, "tremble": true },
+        { "name": "trunk_padlock", "visible": true },
+        { "name": "crying_waves_group", "visible": false }
+      ],
+      "lightEvents": [
+        { "type": "lock-pulse", "at": 0.0, "duration": 2.5, "pos": [1.45, 0.52, 1.12], "intensity": 2.6 }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.65, 0, 0.75],
+          "facing": 1,
+          "yaw": 1.42,
+          "pose": "reach-padlock",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": []
+    },
+    {
+      "id": "s22",
+      "beat": "Amanecer 06:00",
+      "t0": 48.0,
+      "t1": 50.2,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-sunrise-dawn",
+      "transitionIn": "flashCut",
+      "softGodRay": true,
+      "narration": "No abras hasta que amanezca.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 1.52, 3.55],
+        "to": [0.42, 1.45, 3.15],
+        "lookAt": [0.45, 1.18, -1.0],
+        "lens": 34
+      },
+      "props": [
+        { "name": "window_night_pane", "visible": false },
+        { "name": "window_dawn_pane", "visible": true },
+        { "name": "clock_0300", "visible": false },
+        { "name": "clock_0558", "visible": false },
+        { "name": "clock_0600", "visible": true },
+        { "name": "heavy_trunk", "visible": true },
+        { "name": "trunk_padlock", "visible": true },
+        { "name": "crying_waves_group", "visible": false }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.15, 0, 0.55],
+          "facing": 1,
+          "yaw": 0.15,
+          "pose": "relief",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "godray" },
+        { "type": "dust", "count": 24 }
+      ],
+      "sfx": [{ "at": 0.08, "type": "sparkle" }]
+    },
+    {
+      "id": "s23",
+      "beat": "¿Aguantas o caes?",
+      "t0": 50.2,
+      "t1": 53.0,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-sunrise-dawn",
+      "transitionIn": "cut",
+      "softGodRay": true,
+      "narration": "Y tú... ¿aguantas sin abrir o caes en la trampa?",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 1.42, 3.25],
+        "to": [0.28, 1.38, 2.78],
+        "lookAt": [0.48, 1.02, 0.55],
+        "lens": 36
+      },
+      "props": [
+        { "name": "window_night_pane", "visible": false },
+        { "name": "window_dawn_pane", "visible": true },
+        { "name": "clock_0300", "visible": false },
+        { "name": "clock_0558", "visible": false },
+        { "name": "clock_0600", "visible": true },
+        { "name": "heavy_trunk", "visible": true },
+        { "name": "trunk_padlock", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.18, 0, 0.62],
+          "facing": 1,
+          "yaw": 0.08,
+          "speaking": true,
+          "pose": "point",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "godray" },
+        { "type": "dust", "count": 24 }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s24",
+      "beat": "Cierre · Ruleta",
+      "t0": 53.0,
+      "t1": 55.2,
+      "set": "chuckyHouseWorld",
+      "lighting": "horror-sunrise-dawn",
+      "transitionIn": "cut",
+      "softGodRay": true,
+      "narration": "Comenta quién sigue en la ruleta.",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.42, 1.42, 3.15],
+        "to": [0.52, 1.58, 3.65],
+        "lookAt": [0.55, 1.02, 0.45],
+        "lens": 34
+      },
+      "props": [
+        { "name": "window_night_pane", "visible": false },
+        { "name": "window_dawn_pane", "visible": true },
+        { "name": "clock_0300", "visible": false },
+        { "name": "clock_0558", "visible": false },
+        { "name": "clock_0600", "visible": true },
+        {
+          "name": "heavy_trunk",
+          "visible": true,
+          "bounce": { "amp": 0.08, "freq": 4.0 }
+        },
+        { "name": "trunk_padlock", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.15, 0, 0.58],
+          "facing": 1,
+          "yaw": 0.06,
+          "pose": "arms-crossed",
+          "heldProp": null,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "godray" },
+        { "type": "dust", "count": 24 }
+      ],
+      "sfx": [{ "at": 0.8, "type": "thud" }]
+    }
+  ]
+}
